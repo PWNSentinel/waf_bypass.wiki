@@ -1,1 +1,1 @@
-# Welcome to the waf_bypass wiki!
+## Here we review the purposes and functions of web application firewalls, the challenges of target scanning, how to identify WAFs and strategies for evading them using waf_bypass and other tools and strategies.  
